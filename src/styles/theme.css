@@ -1,0 +1,59 @@
+:root {
+  --bg-primary: #050708;
+  --bg-secondary: #0a0c10;
+  --text-primary: #f0f2f5;
+  --text-secondary: #7a8a9a;
+
+  --accent-cyan: #00e5ff;
+  --accent-blue: #2979ff;
+  --accent-purple: #aa00ff;
+  --accent-green: #00e676;
+
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.07);
+  --glass-hover: rgba(255, 255, 255, 0.06);
+
+  --gradient-text: linear-gradient(135deg, #00e5ff 0%, #2979ff 50%, #aa00ff 100%);
+  --gradient-bg:
+    radial-gradient(ellipse at 80% 10%, rgba(0, 229, 255, 0.07) 0%, transparent 50%),
+    radial-gradient(ellipse at 10% 90%, rgba(170, 0, 255, 0.07) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(41, 121, 255, 0.04) 0%, transparent 60%);
+
+  --shadow-glow: 0 0 40px rgba(0, 229, 255, 0.1);
+}
+
+[data-theme='light'] {
+  --bg-primary: #f0f4ff;
+  --bg-secondary: #ffffff;
+  --text-primary: #0d1117;
+  --text-secondary: #5a6a7a;
+
+  --accent-cyan: #0288d1;
+  --accent-blue: #1565c0;
+  --accent-purple: #6a1b9a;
+  --accent-green: #00897b;
+
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(0, 0, 0, 0.07);
+  --glass-hover: rgba(255, 255, 255, 0.9);
+
+  --gradient-text: linear-gradient(135deg, #0288d1 0%, #1565c0 50%, #6a1b9a 100%);
+  --gradient-bg:
+    radial-gradient(ellipse at 80% 10%, rgba(2, 136, 209, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 10% 90%, rgba(106, 27, 154, 0.08) 0%, transparent 50%);
+
+  --shadow-glow: 0 0 40px rgba(2, 136, 209, 0.1);
+}
+
+.theme-toggle,
+.lang-toggle {
+  outline: none;
+}
+
+.icon-moon {
+  color: var(--accent-cyan);
+}
+
+.icon-sun {
+  color: #ffa726;
+}
